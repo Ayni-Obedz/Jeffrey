@@ -33,7 +33,7 @@ function RoleCard({ role, index }: { role: Role; index: number }) {
             {role.logo ? (
              <img src={role.logo} alt={`${role.company} logo`} className="h-full w-full object-contain" />
             ) : (
-              <span className={`text-2xl font-extrabol ${tone.text}`}>{String(index + 1).padStart(2, "0")}</span>  
+              <span className={`text-2xl font-extrabold ${tone.text}`}>{String(index + 1).padStart(2, "0")}</span>  
             )}
           </span>
 
@@ -63,11 +63,11 @@ function RoleCard({ role, index }: { role: Role; index: number }) {
                 style={{ left: `${left}%`, width: inView ? `${width}%` : "0%" }}
               />
               {YEARS.map((y) => (
-                <span key={y} aria-hidden className="absolute -top-1 h-3.5 w-px gb-white/20" style={{ left: `${pos(y)}%` }} />
+                <span key={y} aria-hidden className="absolute -top-1 h-3.5 w-px bg-white/20" style={{ left: `${pos(y)}%` }} />
               ))}
             </div>
             
-            <div className="relative mt-3 h-4 text-10px text-white/40">
+            <div className="relative mt-3 h-4 text-[10px] text-white/40">
               {YEARS.map((y, i) => (
               <span
                key={y}

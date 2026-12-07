@@ -22,9 +22,13 @@ export default function CompanyMarquee({ companies, duration = 30000 }: Props) {
 
   return (
     <div
-      onMouseEnter={() => animRef.current?.play()}
+      onMouseEnter={() => animRef.current?.pause()}
       onMouseLeave={() => animRef.current?.play()}
-      className="[relative overflow-hidden mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent)]"
+      className="relative overflow-hidden"
+      style={{
+        maskImage: "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
+        WebkitMaskImage: "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
+      }}
     >
       <ul ref={trackRef} className="flex w-max items-center">
         {row.map((c, i) => (

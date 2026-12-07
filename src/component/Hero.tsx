@@ -50,9 +50,16 @@ export default function Hero() {
         className="absolute inset-0 h-full w-full object-fill"
         />
         <div className="absolute inset-0 bg-ink/50" />
-        <div className="absolute -top-40 left-1/4 h-32rem w-32rem animate-float rounded-full bg-accent/30 blur-[120px] motion-reduce:animate-none" />
-        <div className="absolute -bottom-40 right-1/4 h-28rem] w-28rem animate-float-slow rounded-full bg-leaf/25 blur-[120px] motion-reduce:animate-none" />
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-size:64px_64px mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)" />
+        <div className="absolute -top-40 left-1/4 h-[32rem] w-[32rem] animate-float rounded-full bg-accent/30 blur-[120px] motion-reduce:animate-none" />
+        <div className="absolute -bottom-40 right-1/4 h-[28rem] w-[28rem] animate-float-slow rounded-full bg-leaf/25 blur-[120px] motion-reduce:animate-none" />
+        <div
+          className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.05)_1px,transparent_1px)]"
+          style={{
+            backgroundSize: "64px 64px",
+            maskImage: "radial-gradient(ellipse at center, black 30%, transparent 75%)",
+            WebkitMaskImage: "radial-gradient(ellipse at center, black 30%, transparent 75%)",
+          }}
+        />
       </div>
 
       <div className="mx-auto max-w-5xl">

@@ -9,7 +9,7 @@ export default function ContactSection() {
     >
       <div
         aria-hidden
-        className="absolute left-1/2 top-0 -z-10 h-96 w-40rem -translate-x-1/2 rounded-full bg-accent/20 blur-[140px]"
+        className="absolute left-1/2 top-0 -z-10 h-96 w-[40rem] -translate-x-1/2 rounded-full bg-accent/20 blur-[140px]"
       />
 
       <div className="mx-auto max-w-4xl px-6 text-center">

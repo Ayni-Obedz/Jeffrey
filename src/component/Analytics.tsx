@@ -17,7 +17,7 @@ export default function Analytics() {
           <StatGrid />
         </div>
 
-        <div ref={ref} className="mt-10 rounded-3xl border border-white/10 bg-white/0.03 p-6 md:p-10">
+        <div ref={ref} className="mt-10 rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-10">
           <h3 className="mb-8 text-xl font-bold">Leads generated per month</h3>
           <div className="flex h-56 items-end gap-2 md:gap-4">
             {leadsByMonth.map((d, i) => (

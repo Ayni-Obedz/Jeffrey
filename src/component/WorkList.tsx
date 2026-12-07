@@ -33,11 +33,17 @@ export default function WorkList({ items, limit, filterable = false }: Props) {
       <div>
         {shown.map((item) => (
           <article key={item.title} className="grid gap-6 border-t border-white/10 py-10 md:grid-cols-[1fr_1.2fr] md:gap-12">
-            <div className="aspect-video overflow-hidden rounded-2xl bg-linear-to-br from-accent/40 via-ink to-leaf/40">
+            <div className="overflow-hidden rounded-2xl">
               {item.image ? (
-                <img src={item.image} alt="" className="h-full w-full object-cover" />
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  className="block h-auto w-full object-cover transition-transform duration-300 hover:scale-105"
+                />
               ) : (
-                <div className="flex h-full items-center justify-center text-sm text-white/50">[Project image]</div>
+                <div className="flex aspect-video items-center justify-center bg-ink text-sm text-white/50">
+                  [Project image]
+                </div>
               )}
             </div>
             <div className="flex flex-col justify-center">

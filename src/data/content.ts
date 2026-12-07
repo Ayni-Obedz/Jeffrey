@@ -22,7 +22,7 @@ const whatsapp = `https://wa.me/2348083782793?text=${encodeURIComponent(
 )}`;
 
 export const site = {
-  name: " JEFFREY EJEZIE",
+  name: "JEFFREY EJEZIE",
   logo:"/Bro Jeff/Jeff.jpeg",
   title: "",
   company: "",
@@ -41,7 +41,7 @@ export const navLinks = [
 export const socials: Social[] = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/jeffrey-ejezie/", icon: FaLinkedinIn },
   { label: "Whatsapp", href: whatsapp, icon: FaWhatsapp, },
-  { label: "Instagram", href: "https://www.instagram.com/direct/t/120932122631791", icon: FaInstagram, },
+  { label: "Instagram", href: "https://www.instagram.com/jeffreyejeziejw/", icon: FaInstagram, },
   { label: "Email", href: `mailto:${site.email}`, icon: SiGmail, },
 ];
 
@@ -79,7 +79,7 @@ export const works: WorkItem[] = [
   { title: "Launching a B2B AI Product Marketing and Sales Campaign", image: "/Work experience/B2B AI.png", blurb: "Planned and ran a multi-channel campaign built around one offer and one clear call to action.", categories: ["Marketing"], date: "", result: "10K reach", href: "/work/ai-campaign" },
   { title: "Outbound lead generation for Efficacy Professional Services", image: "/Work experience/2.png", blurb: "Built a targeted prospect list, wrote the outreach sequences and tracked replies through to booked calls.", categories: ["Lead Gen", "Sales"], date: "", result: "1k+ qualified leads a month", href: "/work/lead-generation" },
   { title: "Growing SalesPulse from the bottom up", image: "/Work experience/SalesPulse logo.jpeg", blurb: "Set the strategy, hired the team and put reporting in place so decisions came from numbers.", categories: ["Leadership"], date: "2026", result: "4M+ revenue", href: "/work/growth-system" },
-  { title: "Email and retention programme for Efficacy Professional Services", image: "", blurb: "Segmented the customer list and automated the messages that bring buyers back.", categories: ["Marketing", "Lead Gen"], date: "2025-2026", result: "+5% repeat purchases", href: "/work/email-outreach" },
+  { title: "Email and retention programme for Efficacy Professional Services", image: "/Work experience/retention.png", blurb: "Segmented the customer list and automated the messages that bring buyers back.", categories: ["Marketing", "Lead Gen"], date: "2025-2026", result: "+5% repeat purchases", href: "/work/email-outreach" },
   { title: "Training the sales team at Septa Software", image: "/Work experience/Septa Software Growth Training Session.png", blurb: "Wrote the playbook, ran the workshops and coached reps on discovery calls and objections.", categories: ["Sales", "Leadership"], date: "2026", result: "90% quota attainment", href: "/work/sales-process" },
 ];
 
@@ -103,7 +103,7 @@ export const roles: Role[] = [
   {
     company: "Lexar Business Support",
     role: "Customer Success Manager",
-    logo: "/Experience logo/Lexar logo – 28 Oct 2026, 3.37 pm.png",
+    logo: "/Experience logo/Lexar logo.png",
     period: "Dec 2023 to May 2025",
     start: 2023.92,
     end: 2025.33,

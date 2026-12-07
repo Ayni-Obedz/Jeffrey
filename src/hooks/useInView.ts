@@ -8,17 +8,14 @@ export function useInView<T extends Element>(
   rootMargin = "0px 0px -80px 0px",
 ) {
   const ref = useRef<T>(null);
-  const [inView, setInView] = useState(false);
+  // Very old browsers: just show everything
+  const [inView, setInView] = useState(
+    () => typeof IntersectionObserver === "undefined",
+  );
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-
-    // Very old browsers: just show everything
-    if (typeof IntersectionObserver === "undefined") {
-      setInView(true);
-      return;
-    }
 
     const io = new IntersectionObserver(
       ([entry]) => {

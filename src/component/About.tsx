@@ -12,7 +12,7 @@ export default function About() {
     <section id="about" className="relative isolate overflow-hidden border-t border-white/10 bg-ink text-white">
       {/* Soft colour glows behind everything */}
       <div aria-hidden className="absolute -left-32 top-10 -z-20 h-[28rem] w-[28rem] rounded-full bg-accent/15 blur-[120px]" />
-      <div aria-hidden className="absolute bottom-0 right-1/4 -z-20 h-24rem w-[24rem] rounded-full bg-leaf/15 blur-[120px]" />
+      <div aria-hidden className="absolute bottom-0 right-1/4 -z-20 h-[24rem] w-[24rem] rounded-full bg-leaf/15 blur-[120px]" />
 
       {/* Portrait: put a transparent PNG at public/portrait.png. It sits on the right, behind the text. */}
       <img
