@@ -37,8 +37,8 @@ export default function ContactSection() {
               <li key={s.label}>
                 <a
                   href={s.href}
-                  target="_blank"
-                  rel="noreferrer"
+                  target={s.href.startsWith("mailto:") ? undefined : "_blank"}
+                  rel={s.href.startsWith("mailto:") ? undefined : "noreferrer"}
                   aria-label={s.label}
                   title={s.label}
                   className="flex h-12 w-12 items-center justify-center rounded-full border border-white/20 text-xl transition hover:border-leaf hover:bg-leaf hover:text-ink"

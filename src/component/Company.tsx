@@ -64,7 +64,7 @@ function VisitButton({ className = "", label = "Learn more at SalesPulse" }: { c
       rel="noreferrer"
       className={`inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold transition hover:scale-105 motion-reduce:transition-none ${className}`}
     >
-      {label} <span aria-hidden>↗</span>
+      {label} <span aria-hidden>&rarr;</span>
     </a>
   );
 }
@@ -332,7 +332,7 @@ export default function Company() {
 //       rel="noreferrer"
 //       className={`inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold transition hover:scale-105 motion-reduce:transition-none ${className}`}
 //     >
-//       {label} <span aria-hidden>↗</span>
+//       {label} <span aria-hidden>&rarr;</span>
 //     </a>
 //   );
 // }

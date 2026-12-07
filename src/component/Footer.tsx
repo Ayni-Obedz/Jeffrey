@@ -11,7 +11,7 @@ export default function Footer() {
         <ul className="flex flex-wrap gap-6">
           {socials.map((s) => (
             <li key={s.label}>
-              <a href={s.href} target="_blank" rel="noreferrer" className="text-sm font-medium text-white/70 transition hover:text-accent">
+              <a href={s.href} target={s.href.startsWith("mailto:") ? undefined : "_blank"} rel={s.href.startsWith("mailto:") ? undefined : "noreferrer"} className="text-sm font-medium text-white/70 transition hover:text-accent">
                 {s.label}
               </a>
             </li>

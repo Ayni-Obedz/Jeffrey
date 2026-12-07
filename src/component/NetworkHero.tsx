@@ -376,11 +376,21 @@ export default function NetworkHero() {
     window.setTimeout(fireBurst, RET + SPREAD); // burst when the light is back at the centre
   }, [fireBurst]);
 
-  // Sends the first light by itself shortly after the page opens
+  // Sends the first light after the loader finishes (and on every replay)
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const t = window.setTimeout(sendLight, 800);
-    return () => window.clearTimeout(t);
+    let t = 0;
+    const run = () => {
+      window.clearTimeout(t);
+      busy.current = false;
+      burstAt.current = 0;
+      t = window.setTimeout(sendLight, 800);
+    };
+    window.addEventListener("loader-done", run);
+    return () => {
+      window.clearTimeout(t);
+      window.removeEventListener("loader-done", run);
+    };
   }, [sendLight]);
 
   return (

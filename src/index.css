@@ -17,10 +17,7 @@
 
 
   /* Swap this stack for the bold font once chosen */
-  --font-sans: 
-Manrope (woff2)
-"Segoe UI"
-sans-serif;
+  --font-sans: "Roboto Condensed", sans-serif;
 
   --animate-float: float 14s ease-in-out infinite;
   --animate-float-slow: float 22s ease-in-out infinite reverse;
@@ -49,5 +46,35 @@ sans-serif;
 }
 
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--color-ink); }
+body { margin: 0; background: var(--color-ink); font-family: "Roboto Condensed", sans-serif; font-optical-sizing: auto; }
 section[id] { scroll-margin-top: 4.5rem; }
+
+:root {
+  --webpage-bg: #141515;
+  --webpage-1: #ffffff;
+  --webpage-2: #a1a1aa;
+  --webpage-line: #2a2b2b;
+}
+
+.bg-webpage { background-color: var(--webpage-bg); }
+.text-webpage-1 { color: var(--webpage-1); }
+.text-webpage-2 { color: var(--webpage-2); }
+.border-webpage { border-color: var(--webpage-line); }
+
+@keyframes globe-spin {
+  0%   { transform: scaleX(1); animation-timing-function: cubic-bezier(.12, 0, .39, 0); }
+  50%  { transform: scaleX(0); animation-timing-function: cubic-bezier(.61, 1, .88, 1); }
+  100% { transform: scaleX(1); }
+}
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+@keyframes draw { from { stroke-dashoffset: 1; } }
+@keyframes pop  { from { opacity: 0; transform: scale(0); } }
+
+.globe-meridian { transform-box: fill-box; transform-origin: center; animation: globe-spin 4s linear infinite; }
+.loader-word    { display: inline-block; animation: rise .6s cubic-bezier(.22, 1, .36, 1) backwards; }
+.loader-arc     { stroke-dasharray: 1; animation: draw 1s ease-out backwards; }
+.loader-node    { transform-box: fill-box; transform-origin: center; animation: pop .4s ease-out backwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .globe-meridian, .loader-word, .loader-arc, .loader-node { animation: none; }
+}

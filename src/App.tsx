@@ -1,5 +1,6 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import Layout from "./component/Layout";
+import Loader from "./component/Loader";
 import NetworkHero from "./component/NetworkHero";
 import Hero from "./component/Hero";
 import About from "./component/About";
@@ -16,8 +17,28 @@ import { tools } from "./data/content";
 import { cases } from "./data/cases";
 
 function Home() {
+  const [showLoader, setShowLoader] = useState(true);
+  const [loaderKey, setLoaderKey] = useState(0);
+
+  const done = () => {
+    setShowLoader(false);
+    window.dispatchEvent(new Event("loader-done"));
+  };
+
+  useEffect(() => {
+    const replay = () => {
+      window.scrollTo(0, 0);
+      setShowLoader(true);
+      setLoaderKey((k) => k + 1);
+    };
+    window.addEventListener("replay-loader", replay);
+    return () => window.removeEventListener("replay-loader", replay);
+  }, []);
+
   return (
-    <Layout>
+    <>
+      {showLoader && <Loader key={loaderKey} onDone={done} />}
+      <Layout>
       <NetworkHero />
       <Reveal><Hero /></Reveal>
       <Reveal><About /></Reveal>
@@ -34,6 +55,7 @@ function Home() {
       <Reveal><Analytics /></Reveal>
       <Reveal><ContactSection /></Reveal>
     </Layout>
+    </>
   );
 }
 

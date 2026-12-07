@@ -13,13 +13,17 @@ export default function CaseStudy({ study }: { study: Case }) {
   const next = cases[(cases.indexOf(study) + 1) % cases.length];
 
   useEffect(() => {
+    const prev = document.title;
     document.title = study.title;
+    return () => {
+      document.title = prev;
+    };
   }, [study]);
 
   return (
     <div className={`min-h-screen font-sans text-white bg-linear-to-br from-white/80 via-ink to-leaf/90 ${study.page} `}>
       <article className="mx-auto max-w-3xl px-6 py-10 md:py-14">
-        <a href="/#work" className="border-red/10  rounded-3xl text-sm text-white/60 transition hover:text-white">
+        <a href="/#work" className="text-sm text-white/60 transition hover:text-white">
           ← Work
         </a>
 
