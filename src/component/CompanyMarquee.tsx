@@ -34,7 +34,10 @@ export default function CompanyMarquee({ companies, duration = 30000 }: Props) {
         {row.map((c, i) => (
           <li key={i} aria-hidden={i >= companies.length} className="shrink-0 pr-16">
             {c.logo ? (
-              <img src={c.logo} alt={c.name} className="h-8 w-auto opacity-60 transition hover:opacity-100" />
+              <div className="flex flex-col items-center gap-2">
+                <img src={c.logo} alt={c.name} className="h-8 w-auto opacity-60 transition hover:opacity-100" />
+                <span className="whitespace-nowrap text-xs text-white/50">{c.name}</span>
+              </div>
             ) : (
               <span className="text-2xl font-extrabold tracking-tight text-white/50">{c.name}</span>
             )}

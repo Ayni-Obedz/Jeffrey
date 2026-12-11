@@ -1,18 +1,27 @@
 // CONTACT SECTION
 import { site, socials } from "../data/content";
+import PixelEarth from "./PixelEarth";
+
 
 export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="relative isolate overflow-hidden border-t border-white/10 py-28"
+      className="relative isolate overflow-hidden py-28"
     >
+      <PixelEarth className="absolute inset-0 -z-10 h-full w-full opacity-60" ring={false} tiles={false} />
+
       <div
         aria-hidden
-        className="absolute left-1/2 top-0 -z-10 h-96 w-[40rem] -translate-x-1/2 rounded-full bg-accent/20 blur-[140px]"
+        className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-ink to-transparent"
       />
 
-      <div className="mx-auto max-w-4xl px-6 text-center">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute left-1/2 top-0 -z-10 h-96 w-[40rem] -translate-x-1/2 rounded-full bg-accent/20 blur-[140px]"
+      />
+
+      <div className="relative z-10 mx-auto max-w-4xl px-6 text-center">
         <h2 className="text-4xl font-extrabold tracking-tight md:text-7xl">
           Let's talk about your growth opportunity.
         </h2>

@@ -45,7 +45,7 @@ export default function Navbar() {
         <nav
           className={`${pill} hidden items-center gap-0.5 p-1 sm:flex lg:gap-1 lg:p-1.5`}
         >
-          {navLinks.map((l) => (
+          {[...navLinks, { to: "#contact", label: "Contact" }].map((l) => (
             <a
               key={l.to}
               href={l.to}

@@ -54,6 +54,9 @@ section[id] { scroll-margin-top: 4.5rem; }
   --webpage-1: #ffffff;
   --webpage-2: #a1a1aa;
   --webpage-line: #2a2b2b;
+  --earth: #2b2bff;
+  --earth-ocean: rgba(255, 255, 255, 0.18);
+  --earth-ring: #ff6a3d;
 }
 
 .bg-webpage { background-color: var(--webpage-bg); }
